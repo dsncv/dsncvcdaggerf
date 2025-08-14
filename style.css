@@ -1,0 +1,44 @@
+body {
+    font-family: Comfortaa, sans-serif;
+    background: #FAD2DF;
+    text-align: center;
+    padding: 40px;
+}
+
+h1 {
+    color: ##470040;
+}
+
+.menu-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.menu-buttons a {
+    background: #FC88BB;
+    color: #400719;
+    padding: 15px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 18px;
+    transition: background 0.3s;
+}
+
+.menu-buttons a:hover {
+    background: #F772AF;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+ul li {
+    background: #F09EC1;
+    margin: 5px;
+    padding: 10px;
+    border-radius: 50px;
+}
+
